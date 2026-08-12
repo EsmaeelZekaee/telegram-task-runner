@@ -1,0 +1,13 @@
+## .NET build artifacts
+bin/
+obj/
+
+## IDE-specific files
+.vs/
+.idea/
+*.user
+*.suo
+
+## OS files
+.DS_Store
+Thumbs.db
